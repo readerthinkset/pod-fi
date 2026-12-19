@@ -1,0 +1,30 @@
+{
+ "brand": "VELOCITY FINNISH",
+ "language": "Finnish",
+ "native_label": "SUOMI",
+ "level": "A2",
+ "speaking": "puhuu",
+ "listening": "kuuntelee",
+ "host1": "VILLE",
+ "host2": "AINO",
+ "site": "velocityfinnish.com",
+ "accent": [
+  125,
+  211,
+  252
+ ],
+ "accent2": [
+  59,
+  110,
+  230
+ ],
+ "text_keys": [
+  "target"
+ ],
+ "translit_key": null,
+ "script_font": null,
+ "shape": false,
+ "rtl": false,
+ "spaced": true,
+ "lang_tag": "fi"
+}
